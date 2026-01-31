@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelloWorldVUE 3!</title>
+</head>
+
+<body>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <h1>Introducción a VUE 3</h1>
+    <h2>APP 1 : Pasar un mensaje</h2>
+    <div id="app">
+        <p>Usando interpolación {{ message }}</p>
+        <p>Using v-html directive: <span v-html="message"></span></p>
+    </div>
+    <!-- Inclementa el valor de una variable al hacer click -->
+    <h2>App 2 : Evento OnClick incrementar variable</h2>
+    <div id="app2">
+        <button @click="count++">{{ count }}</button>
+    </div>
+    <!-- Asigna atributos a un elemento mediante v-bind -->
+    <h2> APP 3 : Mediante metodo v-bind asigna atributos a un elemento</h2>
+    <div id="app3">
+        <div v-bind="objectOfAttrs">
+            <p>v-bind en VUE</p>
+        </div>
+        <div :="objectOfAttrs">
+            <p>v-bind en VUE Shorter</p>
+        </div>
+    </div>
+    <!--Como v-bind es común, se puede usar así también :-->
+    <h2>APP 4 : Se puede utilizar expresiones de JavaScript dentro de mustachos</h2>
+    <div id="app4">
+        <p>Suma de una número = {{number +1 }}</p>
+        <button @click="number++">{{ number }}</button>
+    </div>
+    <!-- Utilización de directiva v-if v-else -->
+    <h2>App 5 : Directiva v- if / v-else</h2>
+    <div id="app5">
+        <div>
+            <p v-if="seen">Now you see me</p>
+            <p v-else>Now you don't</p>
+        </div>
+        <button @click="seen=true">Show</button>
+        <button @click="seen=false">Hide</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
