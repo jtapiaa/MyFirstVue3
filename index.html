@@ -40,13 +40,15 @@
     <h2>App 5 : Directiva v- if / v-else</h2>
     <div id="app5">
         <div>
-            <p v-if="seen">Now you see me</p>
-            <p v-else>Now you don't</p>
+            <p v-if="seen === 1">Now you see me</p>
+            <p v-else-if="seen === 0">Now you don't</p>
+            <p v-else>Waiting</p>
         </div>
-        <button @click="seen=true">Show</button>
-        <button @click="seen=false">Hide</button>
+        <button @click="seen=1">Show</button>
+        <button @click="seen=0">Hide</button>
+        <button @click="seen=2">Reset</button>   
+
     </div>
     <script src="script.js"></script>
 </body>
-
 </html>

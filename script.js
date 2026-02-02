@@ -64,7 +64,7 @@ const app5 = createApp({
   },
   data() {
     return {
-      seen: true
+      seen: 2
     }
   }
 })
